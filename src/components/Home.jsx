@@ -1,4 +1,4 @@
-import profileImage from '../assets/profile.svg';
+import profileImage from '../assets/profile.jpg';
 import SocialLinks from './SocialLinks';
 
 export default function Home() {
@@ -25,8 +25,7 @@ export default function Home() {
           <SocialLinks />
         </div>
         <figure className="hero__portrait">
-          <img src={profileImage} alt="Profile image placeholder for Archana Suresh" />
-          <figcaption>Profile photo</figcaption>
+          <img src={profileImage} alt="Archana Suresh" />
         </figure>
       </div>
     </section>
